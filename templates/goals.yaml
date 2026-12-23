@@ -1,0 +1,11 @@
+cargos_alvo: [KYC Analyst, AML Analyst, Financial Crime Analyst, Compliance Analyst, Fraud Analyst]
+senioridade: [pleno, sênior]
+modelo_trabalho: [remoto Brasil, híbrido São Paulo]
+salario_minimo: "definir"      # nunca escrito em formulário sem o banco de respostas
+empresas_preferidas: []
+empresas_evitar: []
+ritmo_semanal: 5
+nota_minima: 70
+limite_por_empresa_mes: 3
+meta_mes: "3 entrevistas"
+autonomia: 1

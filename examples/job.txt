@@ -1,0 +1,9 @@
+Senior KYC Analyst - São Paulo (Hybrid)
+We are looking for a Senior KYC Analyst to perform Enhanced Due Diligence (EDD) and CDD reviews on high-risk customers.
+Requirements:
+- 4+ years in KYC, AML or financial crime compliance at a bank or fintech
+- Strong knowledge of EDD, CDD, PEP and sanctions screening
+- SQL for investigations; Python is a plus
+- Experience with transaction monitoring and SAR/STR reporting
+- Advanced English
+Nice to have: automation of compliance workflows, dbt, Snowflake.

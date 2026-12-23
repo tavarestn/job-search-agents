@@ -1,0 +1,14 @@
+# BANCO-DE-RESPOSTAS: respostas aprovadas pela pessoa para perguntas de formulário.
+# O Agente de Candidatura só responde o que estiver aqui. Pergunta nova = parar e perguntar.
+pretensao_salarial:
+  resposta: "A combinar conforme o pacote total"   # ou um valor aprovado
+  aprovado_em: AAAA-MM-DD
+disponibilidade_inicio: "30 dias após a proposta"
+autorizacao_trabalho_brasil: "Sim"
+precisa_patrocinio_visto: "Não"
+pessoa_com_deficiencia: "PREFIRO DEFINIR"          # só a pessoa decide como responder
+autodeclaracao_raca: "PREFIRO DEFINIR"
+genero: "PREFIRO DEFINIR"
+como_soube_da_vaga: "Site de carreiras da empresa"
+aceita_presencial: "Híbrido em São Paulo; não presencial integral"
+anos_experiencia_area: "PREENCHER com base no PERFIL-BASE, sem arredondar para cima"

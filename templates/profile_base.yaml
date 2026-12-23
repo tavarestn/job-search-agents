@@ -1,0 +1,50 @@
+# PERFIL-BASE: a única fonte de fatos para currículos, cartas e respostas.
+# Exemplo fictício. Substitua pelos seus dados no seu ambiente privado; não publique o seu.
+pessoa:
+  nome: Ana Exemplo
+  cidade: São Paulo, SP
+  email: ana@example.com
+  links: [https://www.linkedin.com/in/ana-exemplo, https://github.com/ana-exemplo]
+  idiomas:
+    - {idioma: Português, nivel: nativo}
+    - {idioma: Inglês, nivel: profissional, fonte: LinkedIn}
+    - {idioma: Espanhol, nivel: básico, fonte: LinkedIn}
+
+experiencias:
+  - id: E1
+    cargo: Analista Sênior de KYC
+    empresa: Fintech Exemplo
+    inicio: 2026-10
+    fim: presente
+    modelo: híbrido
+    fonte: LinkedIn
+    atividades:
+      - {id: E1.1, texto: "Revisão de EDD/CDD de clientes de alto risco na Europa e na Ásia", fonte: LinkedIn}
+  - id: E2
+    cargo: Analista de Ouvidoria
+    empresa: Banco Exemplo
+    inicio: 2025-03
+    fim: 2026-08
+    fonte: LinkedIn
+
+resultados:
+  - id: R1
+    experiencia: E2
+    texto: "Reduziu a latência de um painel de 75 para 5 minutos"
+    numero: "-93%"
+    fonte: currículo 2026
+  - id: R2
+    experiencia: E2
+    texto: "Tempo de resposta de reclamações"
+    numero: PERGUNTAR   # não está escrito em nenhuma fonte: perguntar antes de usar
+
+ferramentas:
+  - {id: T1, nome: SQL, fonte: LinkedIn}
+  - {id: T2, nome: Python, fonte: LinkedIn}
+  - {id: T3, nome: dbt, fonte: eu disse}
+
+certificacoes:
+  - {id: C1, nome: "Certificação Exemplo 200", emissor: "Associação Exemplo", ano: 2025, fonte: LinkedIn}
+
+formacao:
+  - {id: F1, curso: "Tecnólogo em Banco de Dados", instituicao: "Universidade Exemplo", inicio: 2025-12, fim: 2027-06, status: cursando}
